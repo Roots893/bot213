@@ -1,0 +1,14 @@
+[project]
+name = "repl-nix-workspace"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.11"
+dependencies = [
+    "ffmpeg-python>=0.2.0",
+    "psutil>=7.0.0",
+    "python-telegram-bot>=22.3",
+    "telegram>=0.0.1",
+    "yt-dlp>=2025.8.11",
+    "psutil",
+
+]
